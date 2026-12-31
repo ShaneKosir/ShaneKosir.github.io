@@ -60,8 +60,8 @@
 								<div class="container">
 									<h3>Data Visualization and Statistical Modeling</h3>
 									<p>In this project I developed visualizations for a worldwide survey of jet fuels.
-										Visualizations were made to show the distribution of six composition and 20 fit-for-purpose property measurements.
-										Where possible, comparisons are made with historical fuel data, primarily CRC Report 647.
+										Visualizations were made to show the distribution of six composition and 20 property measurements.
+										Where possible, comparisons are made with historic fuel data, primarily CRC Report 647.
 										Partial least squares (PLS) regression models were trained to demonstrate correlations between fuel chemistry and physicochemical properties.
                                     <p>See the full publication <a href="https://crcao.org/wp-content/uploads/2025/12/CRC-AV-33-22_Final-Report.pdf" target="_blank">here</a>.
 									<div class="features">
@@ -69,8 +69,9 @@
 											<a class="image"><img src="images/Tier 1pt5 violin plot.png" alt="" /></a>
 											<div class="inner">
 												<h4>Fuel Composition Violin Plot*</h4>
-												<p>Compound structure descriptors used to train the neural network were generated with RDKIT, an open-source Python toolkit for
-                                                cheminformatics. A total of 27 features were used to train the model.</p>
+												<p>This violin plot shows the distribution of four hydrocarbon classes for the historic (red) and current (blue) fuel surveys.
+												Solid lines represent median values, and dashed lines represent the 25th and 75th percentiles of the data.
+												Note the upshift in cycloalkanes since the historic survey, which was conducted in 2006.</p>
 												<p>*This code is not available due to its proprietary nature.
 											</div>
 										</article>
@@ -78,8 +79,10 @@
 											<a class="image"><img src="images/Tier 3 violin plot.png" alt="" /></a>
 											<div class="inner">
 												<h4>Detailed Fuel Composition Violin Plot*</h4>
-												<p>The raw data used to train the neural network was preprocessed in R. This involved eliminating features with low variance, 
-                                                removing correlated features, removing instances with missing values, and scaling the data.</p>
+												<p>This violin plot shows the distribution of eight hydrocarbon classes (rows) broken out by carbon number (columns).
+													The figure indicates that the current survey has a higher amount of mono, di, and tricycloalkanes compared to CRC Report 647.
+													This upshift is especially apparent from carbon number 12 up.
+												</p>
 												<p>*This code is not available due to its proprietary nature.
 											</div>
 										</article>
@@ -87,8 +90,10 @@
 											<a class="image"><img src="images/IBP parity plot.png" alt="" /></a>
 											<div class="inner">
 												<h4>Partial Least Squares Regression*</h4>
-												<p>A preset grid of neural networks were trained and scored, followed by the random generation of neural networks using 
-                                                the AutoML feature in H2O Flow. The result was a neural network consisting of two hidden layers with 500 neurons each.</p>
+												<p>This figure shows a parity plot and model coefficients for an initial boiling point (IBP) model that took fuel composition as an input.
+												K-fold cross-validation was used to reduce the likelihood of overfitting, and the number of latent variables was optimized.
+												IBP was predicted well, with a normalized root mean square error of 1.9%.
+												The model coefficients indicate a positive trend between IBP and carbon number for n-alkanes, iso-alkanes, and monocycloalkanes.</p>
 												<p>*This code is not available due to its proprietary nature.
 											</div>
 										</article>
