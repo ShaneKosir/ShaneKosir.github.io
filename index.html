@@ -22,7 +22,7 @@
 				</header>
 				<nav id="nav">
 					<ul>
-						<li><a href="#one" class="active">Contact</a></li>
+						<li><a href="#one" class="active">Contact Info</a></li>
 						<li><a href="#two">Data Visualization and Statistical Modeling</a></li>
 						<li><a href="#three">Machine Learning</a></li>
 						<li><a href="#four">Multi-Objective Optimization</a></li>
@@ -52,6 +52,7 @@
 									</header>
 									<p>Email: skosir18@gmail.com
 									<p>Phone: 440-497-7650
+									<p>Note: Code can be viewed by clicking images when section headers have an asterisk (*). 
 								</div>
 							</section>
 
@@ -68,33 +69,30 @@
 										<article>
 											<a class="image"><img src="images/Tier 1pt5 violin plot.png" alt="" /></a>
 											<div class="inner">
-												<h4>Fuel Composition Violin Plot*</h4>
+												<h4>Fuel Composition Violin Plot</h4>
 												<p>This violin plot shows the distribution of four hydrocarbon classes for the historic (red) and current (blue) fuel surveys.
 												Solid lines represent median values, and dashed lines represent the 25th and 75th percentiles of the data.
 												Note the upshift in cycloalkanes since the historic survey, which was conducted in 2006.</p>
-												<p>*This code is not available due to its proprietary nature.
 											</div>
 										</article>
 										<article>
 											<a class="image"><img src="images/Tier 3 violin plot.png" alt="" /></a>
 											<div class="inner">
-												<h4>Detailed Fuel Composition Violin Plot*</h4>
+												<h4>Detailed Fuel Composition Violin Plot</h4>
 												<p>This violin plot shows the distribution of eight hydrocarbon classes (rows) broken out by carbon number (columns).
 													The figure indicates that the current survey has a higher amount of mono, di, and tricycloalkanes compared to CRC Report 647.
 													This upshift is especially apparent from carbon number 12 up.
 												</p>
-												<p>*This code is not available due to its proprietary nature.
 											</div>
 										</article>
 										<article>
 											<a class="image"><img src="images/IBP parity plot.png" alt="" /></a>
 											<div class="inner">
-												<h4>Partial Least Squares Regression*</h4>
+												<h4>Partial Least Squares Regression</h4>
 												<p>This figure shows a parity plot and model coefficients for an initial boiling point (IBP) model that took fuel composition as an input.
 												K-fold cross-validation was used to reduce the likelihood of overfitting, and the number of latent variables was optimized.
 												IBP was predicted well, with a normalized root mean square error of 1.9%.
 												The model coefficients indicate a positive trend between IBP and carbon number for n-alkanes, iso-alkanes, and monocycloalkanes.</p>
-												<p>*This code is not available due to its proprietary nature.
 											</div>
 										</article>
 									</div>
@@ -112,7 +110,7 @@
 											<a href='https://github.com/ShaneKosir/ShaneKosir.github.io/blob/main/ML%20project%20code/Functional%20Groups.py' target="_blank" class="image"><img 
                                             src="images/Molecule features.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Feature Generation with Python</h4>
+												<h4>Feature Generation with Python*</h4>
 												<p>Compound structure descriptors used to train the neural network were generated with RDKIT, an open-source Python toolkit for
                                                 cheminformatics. A total of 27 features were used to train the model.</p>
 											</div>
@@ -121,7 +119,7 @@
 											<a href='https://github.com/skosir18/Portfolio/blob/main/ML%20project%20code/pre_processing.R' target="_blank" class="image"><img 
                                             src="images/Neural Network Flowchart Cropped.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Data Preprocessing with R</h4>
+												<h4>Data Preprocessing with R*</h4>
 												<p>The raw data used to train the neural network was preprocessed in R. This involved eliminating features with low variance, 
                                                 removing correlated features, removing instances with missing values, and scaling the data.</p>
 											</div>
@@ -130,7 +128,7 @@
 											<a href="https://github.com/skosir18/Portfolio/blob/main/ML%20project%20code/predicted_vs_actual.py" target="_blank" class="image"><img 
                                             src="images/Swell Actual vs Predicted 83 percent kfold 10.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Neural Network Training with H2O Flow</h4>
+												<h4>Neural Network Training with H2O Flow*</h4>
 												<p>A preset grid of neural networks were trained and scored, followed by the random generation of neural networks using 
                                                 the AutoML feature in H2O Flow. The result was a neural network consisting of two hidden layers with 500 neurons each.</p>
 											</div>
@@ -152,7 +150,7 @@
 											<a href='https://github.com/ShaneKosir/ShaneKosir.github.io/blob/main/Optimization%20project%20code/latin_hypercube_sampling_SK.py' target="_blank" class="image"><img 
                                             src="images/Methods Flow Chart.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Latin Hypercube Sampling with Python</h4>
+												<h4>Latin Hypercube Sampling with Python*</h4>
 												<p>Latin hypercube sampling was performed using neat hydrocarbon properties and their uncertainties to allow for uncertainty
                                                 propagation through the optimization framework. The result was 100 sets of hydrocarbon properties orthogonally sampled
                                                 from the uncertainties provided in the literature.</p>
@@ -162,21 +160,20 @@
 											<a href="https://github.com/ShaneKosir/ShaneKosir.github.io/blob/main/Optimization%20project%20code/SEED_zoom.py" target="_blank" class="image"><img 
                                             src="images/SEED_zoom.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Optimization with MIDACO Solver*</a></h4>
+												<h4>Optimization with MIDACO Solver**</a></h4>
 												<p>Two general steps were involved in the optimization: (1) 500 optimization rounds with random initial
                                                 guesses serving as initializations and (2) six revision rounds intended to reduce discontinuities across
                                                 Pareto fronts. The final Pareto fronts are shown here.</p>
-                                                <p>*Only the plot code is available here due to the proprietary nature of the code.
+                                                <p>**Only the plot code is available here due to the proprietary nature of the code.
 											</div>
 										</article>
 										<article>
 											<a class="image"><img src="images/Overall_Pareto_Front_Summary_Unique_SS_0_thru_99_r5.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Pareto Front Convergence in Python*</h4>
+												<h4>Pareto Front Convergence in Python</h4>
 												<p>ΔSE, ΔED, and their derivatives were calculated across the Pareto fronts to provide a measure of the
                                                 discontinuities that exist. Values that fell above thresholds for these metrics served as initializations
                                                 for future optimization revisions.</p>
-                                                <p>*This code is not available due to its proprietary nature.
 											</div>
 										</article>
 									</div>
