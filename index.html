@@ -18,16 +18,14 @@
 				<header>
 					<span class="image avatar"><img src="images/palouse.jpg" alt="" /></span>
 					<h1 id="logo"><a href="#">Shane Kosir</a></h1>
-					<p>Chemical engineer and data analyst with three
-                    years of Python and R experience in a
-                    research setting</p>
+					<p>Chemical engineer and data scientist with experience using Python, SQL, R, MATLAB, Tableau, MS Access, and C++.</p>
 				</header>
 				<nav id="nav">
 					<ul>
 						<li><a href="#one" class="active">Contact</a></li>
 						<li><a href="#two">Data Visualization and Modeling Project</a></li>
 						<li><a href="#three">Machine Learning Project</a></li>
-						<li><a href="#four">Optimization Project</a></li>
+						<li><a href="#four">Multi-Objective Optimization Project</a></li>
 						<!-- <li><a href="#five">Time Series Project</a></li> -->
 					</ul>
 				</nav>
@@ -61,14 +59,14 @@
 							<section id="three">
 								<div class="container">
 									<h3>Machine Learning Project</h3>
-									<p>In this project I trained a neural network to predict O-ring volume swell for sustainable aviation fuels.
+									<p>In this project I trained a neural network to predict O-ring volume swell for hydrocarbons typically present in jet fuels.
                                     <p>See the full publication <a href="https://www.sciencedirect.com/science/article/pii/S0016236120308280" target="_blank">here</a>.
 									<div class="features">
 										<article>
 											<a href='https://github.com/ShaneKosir/ShaneKosir.github.io/blob/main/ML%20project%20code/Functional%20Groups.py' target="_blank" class="image"><img 
                                             src="images/Molecule features.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Feature generation with Python</h4>
+												<h4>Feature Generation with Python</h4>
 												<p>Compound structure descriptors used to train the neural network were generated with RDKIT, an open-source Python toolkit for
                                                 cheminformatics. A total of 27 features were used to train the model.</p>
 											</div>
@@ -77,7 +75,7 @@
 											<a href='https://github.com/skosir18/Portfolio/blob/main/ML%20project%20code/pre_processing.R' target="_blank" class="image"><img 
                                             src="images/Neural Network Flowchart Cropped.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Data preprocessing with R</h4>
+												<h4>Data Preprocessing with R</h4>
 												<p>The raw data used to train the neural network was preprocessed in R. This involved eliminating features with low variance, 
                                                 removing correlated features, removing instances with missing values, and scaling the data.</p>
 											</div>
@@ -86,7 +84,7 @@
 											<a href="https://github.com/skosir18/Portfolio/blob/main/ML%20project%20code/predicted_vs_actual.py" target="_blank" class="image"><img 
                                             src="images/Swell Actual vs Predicted 83 percent kfold 10.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Neural network development with H2O Flow</h4>
+												<h4>Neural Network Training with H2O Flow</h4>
 												<p>A preset grid of neural networks were trained and scored, followed by the random generation of neural networks using 
                                                 the AutoML feature in H2O Flow. The result was a neural network consisting of two hidden layers with 500 neurons each.</p>
 											</div>
@@ -95,12 +93,8 @@
 											<a href="https://github.com/skosir18/Portfolio/blob/main/ML%20project%20code/SEED_swell_pareto.py" target="_blank" class="image"><img 
                                             src="images/seed_swell_pareto.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Optimization with Python</h4>
-												<p>The general approach was to use <a href="http://midaco-solver.com/" target="_blank">ant colony optimization</a> in Python
-                                                to maximize fuel performance within operability limits. Only the final plotting code is available here do to confidentiality 
-                                                requirements.</p>
 											</div>
-										</article> -->
+										</article>
 									</div>
 								</div>
 							</section>
@@ -109,18 +103,19 @@
 						<!-- Four -->
 							<section id="four">
 								<div class="container">
-									<h3>Optimization Project</h3>
-									<p>In this project I performed ant colony optimization on a repesentative group of molecules to identify compositions that improve
-                                    the performance of aviation fuel. Credit goes to Robert Stachler for writing the parallel processing code that made this possible.
+									<h3>Multi-Objective Optimization Project</h3>
+									<p>In this project I optimized the specific energy () and energy density () of jet fuel.
+										The approach was to performed ant colony optimization on a repesentative group of hydrocarbons
+										to identify compositions that maximize the energy content while remaining within operability limits.
                                     <p>See the full publication <a href="https://www.sciencedirect.com/science/article/pii/S0016236120317142" target="_blank">here</a>.
 									<div class="features">
 										<article>
 											<a href='https://github.com/ShaneKosir/ShaneKosir.github.io/blob/main/Optimization%20project%20code/latin_hypercube_sampling_SK.py' target="_blank" class="image"><img 
                                             src="images/Methods Flow Chart.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Latin hypercube sampling with Python</h4>
-												<p>Latin hypercube sampling was performed on neat molecule properties and their uncertainties to allow for uncertainty
-                                                propagation through the optimization framework. The result was 100 spreadsheets of molecule properties orthogonally sampled
+												<h4>Latin Hypercube Sampling with Python</h4>
+												<p>Latin hypercube sampling was performed using neat hydrocarbon properties and their uncertainties to allow for uncertainty
+                                                propagation through the optimization framework. The result was 100 sets of hydrocarbon properties orthogonally sampled
                                                 from the uncertainties provided in the literature.</p>
 											</div>
 										</article>
@@ -128,22 +123,21 @@
 											<a href="https://github.com/ShaneKosir/ShaneKosir.github.io/blob/main/Optimization%20project%20code/SEED_zoom.py" target="_blank" class="image"><img 
                                             src="images/SEED_zoom.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Optimization with <a href="http://midaco-solver.com/" target="_blank">MIDACO*</a></h4>
+												<h4>Optimization with MIDACO Solver*</a></h4>
 												<p>Two general steps were involved in the optimization: (1) 500 optimization rounds with random initial
                                                 guesses serving as initializations and (2) six revision rounds intended to reduce discontinuities across
                                                 Pareto fronts. The final Pareto fronts are shown here.</p>
-                                                <p>*Only the plotting code is available here due to confidentiality requirements.
+                                                <p>*Only the plot code is available here due to the proprietary nature of the code.
 											</div>
 										</article>
 										<article>
 											<a class="image"><img src="images/Overall_Pareto_Front_Summary_Unique_SS_0_thru_99_r5.jpg" alt="" /></a>
 											<div class="inner">
-												<h4>Pareto front convergence in Python*</h4>
-												<p>One example of an optimization function that I worked on is Pareto front convergence criteria. ΔSE, ΔED,
-                                                and ΔED derivatives were calculated across the cumulative Pareto fronts to provide a measure of the
+												<h4>Pareto Front Convergence in Python*</h4>
+												<p>ΔSE, ΔED, and their derivatives were calculated across the Pareto fronts to provide a measure of the
                                                 discontinuities that exist. Values that fell outside thresholds for these metrics served as initializations
                                                 for future optimization revisions.</p>
-                                                <p>*This code is not available due to confidentiality requirements.
+                                                <p>*This code is not available due to its proprietary nature.
 											</div>
 										</article>
 									</div>
