@@ -23,10 +23,10 @@
 				<nav id="nav">
 					<ul>
 						<li><a href="#one" class="active">Contact</a></li>
-						<li><a href="#two">Data Visualization and Modeling Project</a></li>
-						<li><a href="#three">Machine Learning Project</a></li>
-						<li><a href="#four">Multi-Objective Optimization Project</a></li>
-						<!-- <li><a href="#five">Time Series Project</a></li> -->
+						<li><a href="#two">Data Visualization and Statistical Modeling</a></li>
+						<li><a href="#three">Machine Learning</a></li>
+						<li><a href="#four">Multi-Objective Optimization</a></li>
+						<!-- <li><a href="#five">Time Series Data</a></li> -->
 					</ul>
 				</nav>
 				<footer>
@@ -55,11 +55,55 @@
 								</div>
 							</section>
 
+						<!-- Two -->
+							<section id="two">
+								<div class="container">
+									<h3>Machine Learning</h3>
+									<p>In this project I trained a neural network to predict O-ring volume swell for hydrocarbons typically present in jet fuel.
+                                    <p>See the full publication <a href="https://www.sciencedirect.com/science/article/pii/S0016236120308280" target="_blank">here</a>.
+									<div class="features">
+										<article>
+											<a href='https://github.com/ShaneKosir/ShaneKosir.github.io/blob/main/ML%20project%20code/Functional%20Groups.py' target="_blank" class="image"><img 
+                                            src="images/Molecule features.jpg" alt="" /></a>
+											<div class="inner">
+												<h4>Feature Generation with Python</h4>
+												<p>Compound structure descriptors used to train the neural network were generated with RDKIT, an open-source Python toolkit for
+                                                cheminformatics. A total of 27 features were used to train the model.</p>
+											</div>
+										</article>
+										<article>
+											<a href='https://github.com/skosir18/Portfolio/blob/main/ML%20project%20code/pre_processing.R' target="_blank" class="image"><img 
+                                            src="images/Neural Network Flowchart Cropped.jpg" alt="" /></a>
+											<div class="inner">
+												<h4>Data Preprocessing with R</h4>
+												<p>The raw data used to train the neural network was preprocessed in R. This involved eliminating features with low variance, 
+                                                removing correlated features, removing instances with missing values, and scaling the data.</p>
+											</div>
+										</article>
+										<article>
+											<a href="https://github.com/skosir18/Portfolio/blob/main/ML%20project%20code/predicted_vs_actual.py" target="_blank" class="image"><img 
+                                            src="images/Swell Actual vs Predicted 83 percent kfold 10.jpg" alt="" /></a>
+											<div class="inner">
+												<h4>Neural Network Training with H2O Flow</h4>
+												<p>A preset grid of neural networks were trained and scored, followed by the random generation of neural networks using 
+                                                the AutoML feature in H2O Flow. The result was a neural network consisting of two hidden layers with 500 neurons each.</p>
+											</div>
+										</article>
+<!-- 										<article>
+											<a href="https://github.com/skosir18/Portfolio/blob/main/ML%20project%20code/SEED_swell_pareto.py" target="_blank" class="image"><img 
+                                            src="images/seed_swell_pareto.jpg" alt="" /></a>
+											<div class="inner">
+											</div>
+										</article>
+									</div>
+								</div>
+							</section>
+						
 						<!-- Three -->
 							<section id="three">
 								<div class="container">
-									<h3>Machine Learning Project</h3>
-									<p>In this project I trained a neural network to predict O-ring volume swell for hydrocarbons typically present in jet fuels.
+									<h3>Machine Learning</h3>
+									<p>In this project I trained a neural network to predict O-ring volume swell for hydrocarbons typically present in jet fuel.
                                     <p>See the full publication <a href="https://www.sciencedirect.com/science/article/pii/S0016236120308280" target="_blank">here</a>.
 									<div class="features">
 										<article>
@@ -99,14 +143,13 @@
 								</div>
 							</section>
 
-
 						<!-- Four -->
 							<section id="four">
 								<div class="container">
-									<h3>Multi-Objective Optimization Project</h3>
-									<p>In this project I optimized the specific energy () and energy density () of jet fuel.
-										The approach was to performed ant colony optimization on a repesentative group of hydrocarbons
-										to identify compositions that maximize the energy content while remaining within operability limits.
+									<h3>Multi-Objective Optimization</h3>
+									<p>In this project I optimized the specific energy (mass basis) and energy density (volume basis) of jet fuel.
+										Ant colony optimization was applied on a repesentative group of hydrocarbons
+										to identify blends that maximized the energy content while remaining within operability limits.
                                     <p>See the full publication <a href="https://www.sciencedirect.com/science/article/pii/S0016236120317142" target="_blank">here</a>.
 									<div class="features">
 										<article>
@@ -135,7 +178,7 @@
 											<div class="inner">
 												<h4>Pareto Front Convergence in Python*</h4>
 												<p>ΔSE, ΔED, and their derivatives were calculated across the Pareto fronts to provide a measure of the
-                                                discontinuities that exist. Values that fell outside thresholds for these metrics served as initializations
+                                                discontinuities that exist. Values that fell above thresholds for these metrics served as initializations
                                                 for future optimization revisions.</p>
                                                 <p>*This code is not available due to its proprietary nature.
 											</div>
@@ -147,7 +190,7 @@
 						<!-- Five -->
 							<!-- <section id="five">
 								<div class="container">
-									<h3>Time Series Project</h3>
+									<h3>Time Series Data</h3>
 									<p>In this project I trained a neural network to predict carbon emissions based on a limited number of US population characteristics 
                                     (i.e., urban population, gross national income, and age distribution). Credit goes to Kevin Hallinan for providing the spectral analysis code.
                                     <p>See the report <a href="https://github.com/ShaneKosir/ShaneKosir.github.io/blob/main/Time%20series%20project%20files/Project%203%20Final%20Report.pdf" target="_blank">here</a>
